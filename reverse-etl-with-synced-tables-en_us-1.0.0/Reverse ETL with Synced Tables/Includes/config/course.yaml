@@ -1,0 +1,24 @@
+# Course metadata for LB-302: Reverse ETL with Synced Tables
+# Approach B (problem-first, named scenario). See pedagogy-decision.md.
+
+course_id: LB-302
+course_code: "LB-302"
+course_slug: "reverse-etl"
+course_title: Reverse ETL with Synced Tables
+course_version: "3.1"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: B
+
+# Named scenario carried through the integrated lecture+demo (Approach B)
+scenario:
+  company_name: GammaCo
+  industry: "analytics SaaS"
+  baseline_cost_per_month: 1800
+  cost_baseline_rate: "$0.20/CU-hour"
+  current_pain: "Dashboards pull from Delta hourly via JDBC. Sub-second SLA hit only 60% of the time. JDBC compute alone costs $1,800/month."
+
+# Versioning -- pins this course to a specific canonical commit
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T12:23:00Z

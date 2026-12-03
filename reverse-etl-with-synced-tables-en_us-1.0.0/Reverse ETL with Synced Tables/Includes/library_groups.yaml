@@ -1,0 +1,15 @@
+# LB-302: Reverse ETL with Synced Tables -- library groups per lesson.
+# The lecture+demo uses the Lakebase SDK plus psycopg to query synced tables
+# from Postgres. The 'common' group brings in pyyaml/pandas/faker.
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - common
+      - lakebase
+
+  Classroom-Setup-2:                     # lab lesson (placeholder for later)
+    groups:
+      - common
+      - lakebase
