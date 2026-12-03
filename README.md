@@ -19,6 +19,15 @@ branch=[reverse-etl-with-synced-tables](https://github.com/productiveAnalytics/d
 ---
 ---
 
+## Lakebase for AI Agents
+- Full course: https://partner-academy.databricks.com/learn/courses/5681/context-is-everything-lakebase-agent-memory
+
+### AI Context - Lakebase agent memory
+branch=[lakebase-agent-memory](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-agent-memory)
+
+---
+---
+
 ## Lakebase for App Developer
 - Full course: https://partner-academy.databricks.com/learn/course/6359/databricks-apps-with-lakebase
 
