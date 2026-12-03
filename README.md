@@ -2,7 +2,7 @@
 Lakebase (postgres on Databricks) - deep dive
 
 ## Lakebase for Data Engineer 
-- Full course: https://partner-academy.databricks.com/learn/courses/6387/lakebase-for-the-data-engineer
+- Full course: https://partner-academy.databricks.com/learn/courses/6388/lakebase-and-lakehouse-integration (or https://partner-academy.databricks.com/learn/courses/6387/lakebase-for-the-data-engineer)
 
 ### Module 1: Lakebase Autoscaling
 branch=[lakebase-autoscaling](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-autoscaling)
@@ -15,6 +15,9 @@ branch=[lakebase-governance-with-unity-catalog](https://github.com/productiveAna
 
 ### Module 4: Reverse ETL with synced tables
 branch=[reverse-etl-with-synced-tables](https://github.com/productiveAnalytics/databricks-lakebase/tree/reverse-etl-with-synced-tables)
+
+### Module 5: (Postgres) Lakebase to Lakehouse Change Data Feed (CDF)
+branch=[lakebase-to-lakehouse-change-data-feed](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-to-lakehouse-change-data-feed)
 
 ---
 ---
