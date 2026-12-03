@@ -1,0 +1,17 @@
+# Course metadata for LB-301 Governing Lakebase: Unity Catalog + Postgres.
+
+course_id: LB-301
+course_code: "LB-301"
+course_slug: "uc-governance"
+course_title: "Governing Lakebase: Unity Catalog + Postgres"
+course_version: "3.0"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: A
+
+# No scenario block: Approach A is concept-first, no named-company hook.
+
+# Versioning: records which canonical commit this course was generated against.
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T00:00:00Z

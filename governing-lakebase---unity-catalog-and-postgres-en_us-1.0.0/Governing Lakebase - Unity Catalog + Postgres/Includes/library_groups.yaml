@@ -1,0 +1,15 @@
+# Central config: which library groups each Classroom-Setup-N installs.
+# LB-301 UC Governance: lecture+demo uses common + lakebase (SDK for project
+# provisioning + psycopg for any direct PG checks).
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - common
+      - lakebase
+
+  Classroom-Setup-2:                     # lab lesson
+    groups:
+      - common
+      - lakebase
