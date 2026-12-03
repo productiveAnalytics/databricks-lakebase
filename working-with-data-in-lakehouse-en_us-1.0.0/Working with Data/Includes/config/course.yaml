@@ -1,0 +1,15 @@
+# Course metadata for LB-204 Working with Data
+
+course_id: LB-204
+course_code: LB-204
+course_slug: working-data
+course_title: Working with Data
+course_version: "2.3"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: A
+
+# Versioning — records which canonical commit this course was generated against
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T00:00:00Z
