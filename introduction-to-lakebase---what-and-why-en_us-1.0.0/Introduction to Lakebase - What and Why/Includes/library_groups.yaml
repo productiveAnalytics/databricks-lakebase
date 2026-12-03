@@ -1,0 +1,15 @@
+# Course-specific mapping: which library groups each Classroom-Setup-N installs.
+#
+# LB-101 is concept-first and uses only the common library group. Both
+# Classroom-Setup-1 (lecture+demo) and Classroom-Setup-2 (lab) share the
+# same minimal install footprint.
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - common
+
+  Classroom-Setup-2:                     # lab lesson
+    groups:
+      - common

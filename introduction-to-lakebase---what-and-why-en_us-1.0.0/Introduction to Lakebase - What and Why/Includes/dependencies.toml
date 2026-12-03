@@ -1,0 +1,108 @@
+# Master package catalog. Each table is a "group" referenced by
+# library_groups.yaml.
+#
+# Versions are pinned for cohort reproducibility - two classes running on
+# the same DBR a month apart should get the same package versions. Bump
+# intentionally; verify on serverless before merging.
+#
+# Single source of truth: change a version here and every setup script
+# that includes the group picks it up on next run.
+
+[common]
+pyyaml            = "6.0.3"
+pandas            = "2.2.3"
+faker             = "33.3.0"
+# databricks-sdk: needed for Lakebase provisioning in Classroom-Setup-1
+# (w.postgres.create_project, w.postgres.generate_database_credential, etc).
+# The Serverless V5 baseline SDK predates the Lakebase Postgres service
+# module, so we pin to a recent version. The install string uses == which
+# forces pip to upgrade the older baseline. Bump intentionally as the SDK
+# evolves (Lakebase Postgres API is still in Beta).
+databricks-sdk    = "0.117.0"
+# psycopg[binary]: Postgres driver for the Lakebase connection. The [binary]
+# extra pulls precompiled wheels so no system libpq is required on serverless.
+"psycopg[binary]" = "3.3.4"
+# protobuf: the Serverless V5 baseline ships protobuf 5.29.4 alongside
+# googleapis-common-protos 1.65.0 and grpcio-status 1.67.0, both of which
+# require protobuf<6. Without a constraint, pip's resolver upgrades protobuf
+# to 6.x while installing the packages above, which then reports a dependency
+# conflict against those two baseline packages ("protobuf 6.33.6 is
+# incompatible"). Upgrading the two offenders instead overshoots to protobuf
+# 7.x and breaks mlflow-skinny / google-api-core / opentelemetry-proto (all
+# require protobuf<7). Pinning protobuf to the baseline 5.x line keeps the
+# whole environment consistent -- verified on Serverless V5: pip check returns
+# "No broken requirements found". Bump only after re-probing on serverless.
+protobuf          = "5.29.5"
+
+[data-gen]
+dbldatagen = "0.4.0"
+mimesis    = "18.0.0"
+
+[sql-tools]
+sqlglot  = "26.0.1"
+sqlfluff = "3.3.0"
+
+# ---- Lakebase access groups ----
+# These three groups all install the same Lakebase client surface
+# (databricks-sdk + psycopg[binary]). Multiple group names exist because
+# different courses' library_groups.yaml files reference different names
+# historically. They're kept as aliases so existing library_groups.yaml
+# files keep working.
+
+[lakebase]
+databricks-sdk    = "0.117.0"
+"psycopg[binary]" = "3.3.4"
+# protobuf: see [common] note -- pins databricks-sdk 0.117.0 so it hits the
+# same protobuf 6.x upgrade conflict. 5.29.5 satisfies all three constraints.
+protobuf          = "5.29.5"
+
+[lakebase_core]
+databricks-sdk    = "0.117.0"
+"psycopg[binary]" = "3.3.4"
+# protobuf: see [common] note -- pins databricks-sdk 0.117.0 so it hits the
+# same protobuf 6.x upgrade conflict. 5.29.5 satisfies all three constraints.
+protobuf          = "5.29.5"
+
+[databricks_sdk]
+databricks-sdk = "0.117.0"
+# protobuf: see [common] note -- pins databricks-sdk 0.117.0 so it hits the
+# same protobuf 6.x upgrade conflict. 5.29.5 satisfies all three constraints.
+protobuf          = "5.29.5"
+
+# ---- Web app runtimes ----
+# Used by LB-401 (Databricks Apps) and LB-402 (External Apps) for FastAPI
+# + Uvicorn + a Postgres connection pool.
+
+[apps_runtime]
+fastapi          = "0.115.0"
+uvicorn          = "0.32.0"
+"psycopg[pool]"  = "3.3.4"
+
+[apps]
+fastapi  = "0.115.0"
+uvicorn  = "0.32.0"
+
+# ---- ML / Feature engineering ----
+# Used by LB-501 (Online Features) for the feature engineering client and
+# a small scikit-learn model trained against synced features.
+
+[ml]
+mlflow                          = "2.18.0"
+scikit-learn                    = "1.5.2"
+databricks-feature-engineering  = "0.8.0"
+
+# ---- Agent frameworks ----
+# Used by LB-502 (Agent Memory) for LangGraph checkpoint persistence and
+# the Databricks LangChain integration.
+
+[agents]
+langchain             = "0.3.7"
+langchain-core        = "0.3.15"
+langgraph             = "0.2.45"
+databricks-langchain  = "0.1.1"
+
+# ---- SQLAlchemy connection pool patterns ----
+# Used by LB-203 (Connecting & Auth) for the OAuth-refresh do_connect hook.
+
+[sqlalchemy]
+SQLAlchemy = "2.0.36"

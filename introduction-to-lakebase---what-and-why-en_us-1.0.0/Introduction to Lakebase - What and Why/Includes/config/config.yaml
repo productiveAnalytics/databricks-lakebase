@@ -1,0 +1,76 @@
+# Runtime config consumed by _lib/setup_orchestrator.py via
+# setup_demo_environment.
+#
+# LB-101 introduces Lakebase. The classroom setup creates a per-learner UC
+# catalog + schema + volume, then loads 10,000 orders (re-indexed from
+# samples.tpch.orders) for the latency contrast in A.2 and the four use-case
+# beats in section B.
+
+# ---- Course identity ----
+course_name: "Introduction to Lakebase"
+course_slug: "intro-lakebase"     # Tier-2 DNS-safe slug; feeds _lib.naming for resource ids
+course_code: "LB-101"             # internal only; never learner-visible
+serverless_compute_version: "V5"
+dev_mode: false
+resource_cleanup: false
+medallion_lab: false
+# Fresh-every-run: DROP SCHEMA CASCADE at the start of every Classroom Setup so
+# each run hard-deletes the tables/volumes/functions this course created and
+# starts clean. Scoped to this course's schema only (intro_lakebase); the
+# shared labuser_<user> catalog and other courses are never touched. The
+# Lakebase project is hard-purged separately (lakebase.reset_on_setup).
+reset_schema_on_setup: true
+
+# ---- Catalog / Schema / Volume ----
+catalog:
+  prefix: labuser
+  name: null
+  schema_name: intro_lakebase
+  volume_name: seed
+
+# ---- Data ----
+# Orders: 10,000 rows, 500 customers (20 orders each), prices retail-scaled.
+# Predictable dense IDs are required by Verify callouts and lab assertions
+# (order_id=42, customer_id=7, order_id=7777, etc.).
+data:
+  source: samples
+  samples_table: samples.tpch.orders
+  target_table: orders
+  row_count: 10000
+  transform: orionretail_orders
+  enable_change_data_feed: true
+
+# ---- Lakebase ----
+# When enabled, the Classroom Setup calls _lib.setup_lakebase_environment to
+# provision a per-learner Lakebase Autoscaling project, seed the same orders
+# into a Postgres table, and warm up the endpoint. Demo cells can then run
+# the same query against Spark/Delta and Lakebase Postgres for a real local
+# latency contrast instead of cited benchmarks. Disable by removing the
+# section or setting enabled: false.
+lakebase:
+  enabled: true
+  # project_id is built by _lib.naming.project_name(course_slug, email, role)
+  # as lb-{course_slug}-{demo|lab}-{email-slug}. project_id_prefix is retained
+  # only as a legacy fallback for the pre-naming code path and is unused when
+  # course_slug is set above (no course number in it).
+  project_id_prefix: "lb-intro"
+  # No display_name key: the orchestrator sets display_name = project_id so the
+  # Lakebase UI list matches the "Lakebase project" value shown to the learner.
+  pg_version: 17
+  source_columns:                       # columns COPYed from the Delta source
+    - order_id
+    - customer_id
+    - order_total_usd
+    - status
+    - order_date
+  column_types:                         # Postgres DDL per column (same order)
+    order_id:        "BIGINT PRIMARY KEY"
+    customer_id:     "BIGINT"
+    order_total_usd: "NUMERIC(10, 2)"
+    status:          "TEXT"
+    order_date:      "TIMESTAMP"
+  warm_up: true                         # runs SELECT 1 to avoid scale-from-zero
+  # Fresh-every-run: on each Classroom Setup, hard-PURGE the Lakebase project and
+  # recreate it clean (see setup_lakebase_environment). Scoped to THIS course's
+  # project id only; other courses' projects are never touched. Off elsewhere.
+  reset_on_setup: true
