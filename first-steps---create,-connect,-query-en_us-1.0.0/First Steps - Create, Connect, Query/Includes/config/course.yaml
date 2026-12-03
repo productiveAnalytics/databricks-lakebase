@@ -1,0 +1,15 @@
+# Course metadata
+
+course_id: LB-103
+course_code: LB-103
+course_slug: first-steps
+course_title: "First Steps: Create, Connect, Query"
+course_version: "1.0"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: A
+
+# Versioning
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T00:00:00Z
