@@ -1,0 +1,15 @@
+# Course-specific mapping: which library groups each Classroom-Setup-N installs.
+#
+# Groups are defined in Includes/dependencies.toml.
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - common
+      - lakebase
+
+  Classroom-Setup-2:                     # cost-security lab
+    groups:
+      - common
+      - lakebase

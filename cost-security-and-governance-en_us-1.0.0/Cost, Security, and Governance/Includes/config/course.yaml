@@ -1,0 +1,20 @@
+# Course metadata for LB-602 Cost, Security, and Governance.
+
+course_id: LB-602
+course_title: "Cost, Security, and Governance"
+course_version: "6.1"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: B
+
+# Scenario (Approach B)
+scenario:
+  company_name: DeltaFin
+  industry: "financial services"
+  baseline_cost_per_month: 5400
+  cost_baseline_rate: "$0.111/CU-hour"
+
+# Versioning
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: "2026-06-15T00:00:00Z"
