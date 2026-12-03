@@ -1,0 +1,20 @@
+course_id: LB-401
+course_code: "LB-401"
+course_slug: "dbrx-apps"
+slug: LB-401-databricks-apps
+title: Databricks Apps with Lakebase
+number: "4.0"
+audience: Mixed (Developer-leaning)
+pedagogy: A
+shared_lib_commit: 2e03144
+generated_at: 2026-06-15
+description: |
+  Build, configure, and deploy a Databricks App that reads and writes Lakebase
+  using the workspace-managed service principal identity. Covers app.yaml
+  resources, the OAuthConnection token-rotation pattern, the service principal
+  Postgres role, and branch-per-environment deployment.
+learning_objectives:
+  - Describe the Databricks Apps runtime and how app.yaml binds Lakebase as a resource.
+  - Configure a service principal Postgres role using databricks_auth.
+  - Implement an OAuthConnection-backed FastAPI app that reads and writes Lakebase.
+  - Deploy the app and apply branch-per-environment for dev / staging / prod.

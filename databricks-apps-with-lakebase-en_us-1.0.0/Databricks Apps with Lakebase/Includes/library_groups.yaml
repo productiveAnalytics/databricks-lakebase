@@ -1,0 +1,15 @@
+# LB-401 library_groups: which library groups each Classroom-Setup-N installs.
+# Groups are defined in Includes/dependencies.toml.
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - lakebase_core
+      - databricks_sdk
+
+  Classroom-Setup-2:                     # lab lesson
+    groups:
+      - lakebase_core
+      - databricks_sdk
+      - apps_runtime
