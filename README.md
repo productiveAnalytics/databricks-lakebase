@@ -18,6 +18,9 @@ branch=[lakebase-autoscaling](https://github.com/productiveAnalytics/databricks-
 ### Module 2: Lakebase branching (Data time-travel) 
 branch=[working-with-data-in-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/working-with-data-in-lakebase)
 
+#### Module 2-Advanced: Development workflow with Lakebase branching
+branch=[branching-workflows-on-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/branching-workflows-on-lakebase)
+
 ### Module 3: Data Federation & Lakebase Governance w/ Unity Catalog (UC)
 branch=[lakebase-governance-with-unity-catalog](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-governance-with-unity-catalog)
 
