@@ -1,2 +1,38 @@
 # databricks-lakebase
 Lakebase (postgres on Databricks) - deep dive
+
+## Lakebase for Data Engineer 
+- Full course: https://partner-academy.databricks.com/learn/courses/6387/lakebase-for-the-data-engineer
+
+### Module 1: Lakebase Autoscaling
+branch=[lakebase-autoscaling](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-autoscaling)
+
+### Module 2: Lakebase branching (Data time-travel) 
+branch=[working-with-data-in-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/working-with-data-in-lakebase)
+
+### Module 3: Data Federation & Lakebase Governance w/ Unity Catalog (UC)
+branch=[lakebase-governance-with-unity-catalog](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-governance-with-unity-catalog)
+
+### Module 4: Reverse ETL with synced tables
+branch=[reverse-etl-with-synced-tables](https://github.com/productiveAnalytics/databricks-lakebase/tree/reverse-etl-with-synced-tables)
+
+---
+---
+
+## Lakebase for App Developer
+- Full course: https://partner-academy.databricks.com/learn/course/6359/databricks-apps-with-lakebase
+
+### Databricks App with Lakebase
+branch=[databricks-apps-with-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/databricks-apps-with-lakebase)
+
+---
+---
+
+## Architecture
+- Full course: https://partner-academy.databricks.com/learn/courses/6390/lakebase-for-architects-decision-makers
+
+### Lakebase Architecture Deep Dive
+branch=[lakebase-architecture-deep-dive](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-architecture-deep-dive)
+
+### Cost, Security, and Governance in Lakebase
+branch=[cost-security-and-governance-in-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/cost-security-and-governance-in-lakebase)
