@@ -4,6 +4,14 @@ Lakebase (postgres on Databricks) - deep dive
 ## Lakebase for Data Engineer 
 - Full course: https://partner-academy.databricks.com/learn/courses/6388/lakebase-and-lakehouse-integration (or https://partner-academy.databricks.com/learn/courses/6387/lakebase-for-the-data-engineer)
 
+### Module 0: Introduction to Lakebase
+branch=[introduction-to-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/introduction-to-lakebase)
+
+- Use Case 1: **Serve Lakehouse Data to an App** — point read by primary key on Lakebase
+- Use Case 2: **App Backend (Eligibility Lookup)** — small range read on Lakebase
+- Use Case 3: **Capture Changes for AI Agents** — Change Data Feed scan
+- Use Case 4: **AI / ML Application State** — small aggregate on Lakebase
+
 ### Module 1: Lakebase Autoscaling
 branch=[lakebase-autoscaling](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-autoscaling)
 
