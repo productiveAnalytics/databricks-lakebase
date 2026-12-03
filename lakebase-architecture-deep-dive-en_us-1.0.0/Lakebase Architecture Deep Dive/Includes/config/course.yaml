@@ -1,0 +1,17 @@
+# Course metadata for LB-102 Lakebase Architecture Deep Dive
+# Separate from the runtime config.yaml so the skill or tooling can read it
+# without loading the heavier runtime config.
+
+course_id: LB-102
+course_code: LB-102
+course_slug: architecture
+course_title: "Lakebase Architecture Deep Dive"
+course_version: "1.0"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: A
+
+# Versioning: records which canonical commit this course was generated against
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T11:00:00Z
