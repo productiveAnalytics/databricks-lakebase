@@ -1,0 +1,24 @@
+# Course metadata for LB-501: Online Feature Serving on Lakebase
+# Approach B (problem-first, named scenario). See pedagogy-decision.md.
+
+course_id: LB-501
+course_code: LB-501
+course_slug: online-features
+course_title: Online Feature Serving on Lakebase
+course_version: "5.0"
+owner: jade.lauzon@databricks.com
+audience: AI/ML
+pedagogy: B
+
+# Named scenario carried through the integrated lecture+demo (Approach B)
+scenario:
+  company_name: ThetaShop
+  industry: "e-commerce SaaS"
+  baseline_cost_per_month: 1400
+  cost_baseline_rate: "$0.20/CU-hour"
+  current_pain: "Recommendation model needs feature vector in 50 ms. Current setup pulls features from Delta via JDBC: p95 latency 200 ms, SLA met 60% of checkouts. JDBC feature reader fleet costs $1,400/month."
+
+# Versioning -- pins this course to a specific canonical commit
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T14:30:00Z

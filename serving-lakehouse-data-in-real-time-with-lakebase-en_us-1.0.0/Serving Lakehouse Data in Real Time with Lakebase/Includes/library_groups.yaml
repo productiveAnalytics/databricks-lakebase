@@ -1,0 +1,17 @@
+# LB-501: Online Feature Serving on Lakebase -- library groups per lesson.
+# The lecture+demo uses the Databricks SDK, Feature Engineering client, and
+# MLflow to publish features to a Lakebase-backed online store and query
+# a Mosaic AI Model Serving endpoint with automatic feature lookup.
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - common
+      - lakebase
+      - ml
+
+  Classroom-Setup-2:                     # 02-Lab lesson
+    groups:
+      - common
+      - lakebase
