@@ -62,3 +62,6 @@ branch=[lakebase-architecture-deep-dive](https://github.com/productiveAnalytics/
 
 ### Cost, Security, and Governance in Lakebase
 branch=[cost-security-and-governance-in-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/cost-security-and-governance-in-lakebase)
+
+### Lakebase Autoscaling and Scale-to-Zero
+branch=[lakebase-autoscaling-and-scale-to-zero](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-autoscaling-and-scale-to-zero)
