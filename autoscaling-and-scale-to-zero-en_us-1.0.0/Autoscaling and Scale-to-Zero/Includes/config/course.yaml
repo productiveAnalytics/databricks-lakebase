@@ -1,0 +1,23 @@
+# Course metadata for LB-202: Autoscaling and Scale-to-Zero
+# Approach B (problem-first, named scenario). See pedagogy-decision.md.
+
+course_id: LB-202
+course_code: LB-202
+course_slug: autoscaling
+course_title: Autoscaling and Scale-to-Zero
+course_version: "2.1"
+owner: jade.lauzon@databricks.com
+audience: Mixed
+pedagogy: B
+
+# Named scenario carried through the integrated lecture+demo (Approach B)
+scenario:
+  company_name: AcmeCo
+  industry: SaaS
+  baseline_cost_per_month: 1152
+  cost_baseline_rate: "$0.20/CU-hour"
+
+# Versioning — pins this course to a specific canonical commit
+shared_lib_commit: 2e03144
+shared_lib_branch: main
+generated_at: 2026-06-15T17:57:08Z

@@ -1,0 +1,15 @@
+# LB-202: Autoscaling and Scale-to-Zero — library groups per lesson.
+# Both the lecture+demo and the lab use the Lakebase SDK plus psycopg for the
+# wake-up timing harness. The 'common' group brings in pyyaml/pandas/faker.
+
+setup_scripts:
+
+  Classroom-Setup-1:                     # lecture+demo lesson
+    groups:
+      - common
+      - lakebase
+
+  Classroom-Setup-2:                     # lab lesson
+    groups:
+      - common
+      - lakebase
