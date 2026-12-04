@@ -30,6 +30,9 @@ branch=[reverse-etl-with-synced-tables](https://github.com/productiveAnalytics/d
 ### Module 5: (Postgres) Lakebase to Lakehouse Change Data Feed (CDF)
 branch=[lakebase-to-lakehouse-change-data-feed](https://github.com/productiveAnalytics/databricks-lakebase/tree/lakebase-to-lakehouse-change-data-feed)
 
+### Module 6: Serving Lakehouse Data in Real Time with Lakebase
+brach=[serving-lakehouse-data-in-real-time-with-lakebase](https://github.com/productiveAnalytics/databricks-lakebase/tree/serving-lakehouse-data-in-real-time-with-lakebase)
+
 ---
 ---
 
